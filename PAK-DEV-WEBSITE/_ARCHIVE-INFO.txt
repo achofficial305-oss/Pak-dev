@@ -1,4 +1,0 @@
-PAK DEV archive 02-PAK-DEV-WEBSITE.zip
-The deployable website folder, ready for Cloudflare Pages: unzip and upload the folder PAK-DEV-WEBSITE (index.html, _headers and _redirects at its top).
-Part 1 of 1 for this category.
-Paths inside keep the original project layout; unzip all archives into the same folder to rebuild the full tree. See MASTER-INVENTORY.txt for which archive holds which file.
