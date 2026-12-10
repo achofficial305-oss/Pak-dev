@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="PAK DEV favicon">
+  <title>PAK DEV favicon</title>
+  
+  <rect width="64" height="64" rx="12.80" fill="#131518"/>
+  <g transform="translate(7.496,11.167) scale(0.04853080568720379)">
+    <path d="M265,748 L410,588 H565 C625,588 668,548 690,495 C760,462 825,400 895,285 C922,385 915,480 872,565 C810,690 690,748 545,748 Z" fill="#E57921"/>
+    <path d="M78,55 H590 C770,55 880,150 895,285 C820,400 760,460 690,495 C765,440 795,370 775,315 C760,262 715,232 650,232 H78 Z" fill="#FFFFFF"/>
+    <path d="M78,790 V460 C78,390 125,340 195,340 H630 L486,502 H322 Z" fill="#FFFFFF"/>
+  </g>
+</svg>

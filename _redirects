@@ -1,0 +1,3 @@
+# Old portfolio results page now lives at /work (no loop: /work is a real page)
+/results /work 301
+/results.html /work 301
